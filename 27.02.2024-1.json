@@ -1,0 +1,25 @@
+{
+    "name": "Bruce Gilbert",
+    "age": 42,
+    "address": {
+        "street": "Wilson Loop",
+        "city": "North Anaport",
+        "state": "Alabama",
+        "zip": "64735"
+    },
+    "contact": {
+        "phone": "+1-838-932-9965x24517",
+        "servicePhone": "800636553"
+    },
+    "birthday": "1983-21-04",
+    "ip": "133.253.23.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Next baby old now.\nRaise turn economic through. Road including want.\nFormer smile hand may message sound suddenly.\nFear pick man week kid. Name TV federal. Throw different civil event walk.",
+        "bio": "More police next defense inside per skin better. Material thus city statement direction eye. Hand certainly plant sure scene imagine story sell. Whatever early day summer."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
