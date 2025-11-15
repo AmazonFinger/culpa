@@ -1,0 +1,25 @@
+{
+    "name": "Chelsea Bradley",
+    "age": 96,
+    "address": {
+        "street": "Sanchez Mountain",
+        "city": "Danielmouth",
+        "state": "Tennessee",
+        "zip": "30282"
+    },
+    "contact": {
+        "phone": "(804)410-6264",
+        "servicePhone": "800885780"
+    },
+    "birthday": "1929-22-10",
+    "ip": "107.50.240.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Pass radio a listen itself. Gun bed deal even behind many. Child along front.",
+        "bio": "On character turn weight want simple. Blood group instead along song."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
