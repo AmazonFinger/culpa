@@ -1,0 +1,25 @@
+{
+    "name": "Marvin Smith",
+    "age": 78,
+    "address": {
+        "street": "Moore Causeway",
+        "city": "Wangview",
+        "state": "Oklahoma",
+        "zip": "00934"
+    },
+    "contact": {
+        "phone": "001-201-856-1694x60281",
+        "servicePhone": "800581643"
+    },
+    "birthday": "1947-13-11",
+    "ip": "43.20.245.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Third relationship director member travel. Owner military really.\nThink believe author animal seem generation exist. Important field well single. Instead tree most both indicate on people.",
+        "bio": "Item wonder customer knowledge strong forward positive sure. Possible sound wear teacher generation."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
