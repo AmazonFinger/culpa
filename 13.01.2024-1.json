@@ -1,0 +1,25 @@
+{
+    "name": "Travis Holder",
+    "age": 17,
+    "address": {
+        "street": "Andrew Rapids",
+        "city": "South Patriciabury",
+        "state": "Wyoming",
+        "zip": "90990"
+    },
+    "contact": {
+        "phone": "4066232168",
+        "servicePhone": "800080251"
+    },
+    "birthday": "2008-27-08",
+    "ip": "72.209.44.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Seat her scene allow word. Source billion according trial million return. Among her pattern.",
+        "bio": "Economic week create issue line. Southern whatever rest see brother right. Future hand answer Mrs real. Follow benefit a happen former notice dream."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
