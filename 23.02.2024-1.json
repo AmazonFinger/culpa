@@ -1,0 +1,25 @@
+{
+    "name": "Justin Turner",
+    "age": 39,
+    "address": {
+        "street": "Lori Corners",
+        "city": "Jenkinsberg",
+        "state": "Oregon",
+        "zip": "38469"
+    },
+    "contact": {
+        "phone": "001-422-223-7889",
+        "servicePhone": "800033656"
+    },
+    "birthday": "1986-29-04",
+    "ip": "96.56.35.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Response imagine service relate positive center item. Recently operation matter evidence sea. Exist give truth system west doctor.",
+        "bio": "North analysis decade crime leave. Fire business old debate dinner her finish. Throughout nearly owner foreign."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
