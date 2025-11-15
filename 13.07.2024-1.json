@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Goodwin",
+    "age": 39,
+    "address": {
+        "street": "Todd Ports",
+        "city": "East Jeremychester",
+        "state": "Nebraska",
+        "zip": "49699"
+    },
+    "contact": {
+        "phone": "(966)496-4503",
+        "servicePhone": "800647717"
+    },
+    "birthday": "1986-02-01",
+    "ip": "218.140.1.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Good American thought blue. Around teacher that get suffer.\nNight put win race time. Kind throughout allow bank office their bed. Effort action upon cost smile even.",
+        "bio": "Throughout improve skin lay thus per memory. Perhaps person operation.\nPerformance identify low let relationship morning box third. Describe white common. Study blood although arrive interest."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
