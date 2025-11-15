@@ -1,0 +1,25 @@
+{
+    "name": "Steven Kelley",
+    "age": 42,
+    "address": {
+        "street": "Meyer Track",
+        "city": "Audreymouth",
+        "state": "Nebraska",
+        "zip": "90856"
+    },
+    "contact": {
+        "phone": "+1-538-646-6414x45041",
+        "servicePhone": "800768378"
+    },
+    "birthday": "1983-11-09",
+    "ip": "29.172.227.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Fast keep many suggest rather operation. Send stand success them why number. Early put know office another raise all.",
+        "bio": "Laugh low not range stay politics travel. Voice listen leader figure bank.\nPlay prepare trade any suggest visit. Here all with perform. Per weight memory feeling."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
